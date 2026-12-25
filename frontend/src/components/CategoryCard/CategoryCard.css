@@ -1,0 +1,130 @@
+.category-card {
+  position: relative;
+  flex: 0 0 260px;
+  height: 340px;
+  background: var(--pine);
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition:
+    transform 0.5s cubic-bezier(0.25, 1, 0.5, 1),
+    box-shadow 0.5s ease,
+    border-color 0.4s ease,
+    opacity 0.4s ease;
+  opacity: 0.65;
+  transform: scale(0.9);
+}
+
+/* Center card grows + becomes fully visible */
+.category-card.is-center {
+  transform: scale(1.08);
+  opacity: 1;
+  box-shadow: 0 24px 60px rgba(10, 61, 36, 0.35);
+  border-color: var(--tangerine);
+  z-index: 2;
+}
+
+.category-card:hover {
+  border-color: var(--tangerine);
+}
+
+.category-card.is-center:hover {
+  transform: scale(1.12);
+}
+
+.category-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.category-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.category-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: var(--white);
+  border-radius: 50%;
+  transition: all 0.35s ease;
+}
+
+.category-card.is-center .category-icon {
+  background: var(--tangerine);
+  border-color: var(--tangerine);
+}
+
+.category-card:hover .category-icon {
+  transform: scale(1.08) rotate(-5deg);
+}
+
+.category-arrow {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pine);
+  background: var(--white);
+  border-radius: 50%;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.35s ease;
+}
+
+.category-card.is-center .category-arrow,
+.category-card:hover .category-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.category-info {
+  margin-top: auto;
+}
+
+.category-info h3 {
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+.category-info p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.category-bottom {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.jobs-count {
+  color: var(--tangerine);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}

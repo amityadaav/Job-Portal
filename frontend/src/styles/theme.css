@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Brand Colors */
+  --pine: #0a3d24;
+  --pine-deep: #072b19;
+  --pine-soft: #1d4d34;
+  --tangerine: #f55e14;
+  --tangerine-dark: #d94e0c;
+  --tangerine-soft: #fce8db;
+  --cream: #fbfdfc;
+  --mint: #f5f5f0;
+  --muted: #52645b;
+  --muted-soft: #9fb3a8;
+  --line: #e2e8f0;
+  --line-soft: #e8efea;
+  --white: #ffffff;
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Instrument Sans", system-ui, -apple-system, sans-serif;
+
+  /* Spacing Rhythm */
+  --section-y: 90px;
+  --section-y-sm: 60px;
+  --container-x: 5%;
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(10, 61, 36, 0.04);
+  --shadow-md: 0 8px 24px rgba(10, 61, 36, 0.08);
+  --shadow-lg: 0 20px 48px rgba(10, 61, 36, 0.12);
+  --shadow-tangerine: 0 12px 30px rgba(245, 94, 20, 0.15);
+}
+
+/* Global Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--pine);
+  background: var(--cream);
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--pine);
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; }
+img { max-width: 100%; display: block; }
+
+/* Utility: Section headings */
+.section-subtitle {
+  display: inline-block;
+  color: var(--tangerine);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+/* Utility: Container */
+.container {
+  width: 90%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* Utility: View All Link */
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--tangerine);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+.view-all-link:hover {
+  color: var(--tangerine-dark);
+  gap: 10px;
+}
+
+/* Focus states */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--tangerine);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--mint); }
+::-webkit-scrollbar-thumb {
+  background: var(--pine-soft);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--pine); }

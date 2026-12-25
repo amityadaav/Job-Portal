@@ -1,0 +1,139 @@
+/* Featured Jobs */
+.featured-jobs-section {
+  padding: var(--section-y) 0;
+    background: var(--white);
+}
+
+.featured-jobs-container,
+.companies-container,
+.categories-container {
+  width: 90%;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.featured-jobs-heading,
+.companies-heading,
+.categories-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.featured-jobs-heading h2,
+.companies-heading h2,
+.categories-heading h2 {
+  color: var(--pine);
+  font-family: var(--font-display);
+  font-size: 32px;
+  margin: 10px 0;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.featured-jobs-heading p,
+.companies-heading p,
+.categories-heading p {
+  color: #4a6b5d;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 550px;
+}
+
+.featured-jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+}
+
+/* Top Hiring Companies */
+.companies-section {
+  padding: var(--section-y) 0;
+  background: var(--white);
+  position: relative;
+}
+.companies-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(245, 94, 20, 0.03) 0, transparent 35%),
+    radial-gradient(circle at 90% 80%, rgba(10, 61, 36, 0.03) 0, transparent 35%);
+  pointer-events: none;
+}
+
+/* Popular Categories */
+.categories-section {
+  padding: var(--section-y) 0;
+  background: var(--white);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* Marquee */
+.company-marquee-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+  position: relative;
+  padding: 10px 0;
+  mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 5%, black 95%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+}
+.track-left { animation: scroll-left 35s linear infinite; }
+.track-right { animation: scroll-right 35s linear infinite; }
+
+.company-marquee-wrapper:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 10px)); }
+}
+@keyframes scroll-right {
+  0% { transform: translateX(calc(-50% - 10px)); }
+  100% { transform: translateX(0); }
+}
+
+/* Responsive */
+@media (max-width: 1000px) {
+  .featured-jobs-grid { grid-template-columns: repeat(2, 1fr); }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 650px) {
+  .featured-jobs-section,
+  .companies-section,
+  .categories-section {
+    padding: var(--section-y-sm) 0;
+  }
+  .featured-jobs-heading,
+  .companies-heading,
+  .categories-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .featured-jobs-heading h2,
+  .companies-heading h2,
+  .categories-heading h2 {
+    font-size: 26px;
+  }
+  .featured-jobs-grid,
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+}

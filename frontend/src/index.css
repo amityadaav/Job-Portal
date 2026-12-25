@@ -1,0 +1,70 @@
+
+/* Global CSS Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #2563eb;
+  --primary-dark: #1d4ed8;
+  --secondary-color: #0f172a;
+
+  --text-primary: #172554;
+  --text-secondary: #64748b;
+
+  --background-color: #ffffff;
+  --light-background: #f8fafc;
+
+  --border-color: #e2e8f0;
+
+  --success-color: #16a34a;
+  --danger-color: #dc2626;
+
+  --border-radius: 10px;
+  --transition: all 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: none;
+}
+
+::selection {
+  background: #dbeafe;
+  color: #1e40af;
+}

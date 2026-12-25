@@ -1,0 +1,55 @@
+
+/* App Main Styles */
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 70px 0px;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  font-size: 16px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .section {
+    padding: 45px 0;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
